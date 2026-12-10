@@ -31,3 +31,5 @@
 ## YEAR()
 - Para que serve: extrai o ano de uma data
 - Exemplo: WHERE YEAR(OrderDate) = 2025
+
+## DML mexe nos dados, DDL mexe na estrutura, DCL mexe em quem pode acessar.
